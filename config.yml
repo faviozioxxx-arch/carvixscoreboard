@@ -1,0 +1,32 @@
+# Carvix Scoreboard configuration
+# Colors: use Minecraft legacy codes, e.g. &f, &7, &b, &d.
+# Available placeholders:
+# %player% %online% %max_players% %world% %ping% %kills% %deaths%
+# %x% %y% %z% %server% %website%
+
+scoreboard:
+  enabled: true
+  title: "&8&lCARVIX"
+  update-interval-ticks: 20
+  lines:
+    - "&8&m----------------"
+    - "&bИгрок: &f%player%"
+    - "&7"
+    - "&bОнлайн: &f%online%&7/&f%max_players%"
+    - "&bПинг: &f%ping%ms"
+    - "&7 "
+    - "&bУбийства: &f%kills%"
+    - "&bСмерти: &f%deaths%"
+    - "&7  "
+    - "&bМир: &f%world%"
+    - "&7   "
+    - "&f%website%"
+    - "&8&m----------------"
+
+server:
+  name: "carvix.mineserver.uno"
+  website: "carvix.site.je"
+
+messages:
+  enabled: "&aТабло включено."
+  disabled: "&cТабло выключено."

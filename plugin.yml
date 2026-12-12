@@ -1,0 +1,15 @@
+name: CarvixScoreboard
+version: '${version}'
+main: site.carvix.scoreboard.CarvixScoreboard
+api-version: '1.21.11'
+author: Carvix
+description: Clean and configurable sidebar scoreboard for Carvix.
+commands:
+  scoreboard:
+    description: Toggle your Carvix scoreboard.
+    usage: /scoreboard
+    aliases: [sb]
+permissions:
+  carvixscoreboard.toggle:
+    description: Allows toggling the scoreboard.
+    default: true
